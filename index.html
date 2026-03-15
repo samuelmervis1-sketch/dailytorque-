@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>DailyTorque</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚗 DailyTorque</h1>
+
+<div id="menu">
+<h2>Select Difficulty</h2>
+
+<button onclick="startGame('easy')">Easy</button>
+<button onclick="startGame('medium')">Medium</button>
+<button onclick="startGame('hard')">Hard</button>
+</div>
+
+<div id="game" style="display:none">
+
+<h2 id="modeTitle"></h2>
+
+<div class="challenge">
+
+<ul id="clues"></ul>
+
+<input id="answer" placeholder="Enter answer">
+
+<br><br>
+
+<button onclick="checkAnswer()">Submit</button>
+<button onclick="getHint()">Hint</button>
+
+<p id="result"></p>
+
+</div>
+
+<div class="stats">
+🔥 Streak: <span id="streak">0</span>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
